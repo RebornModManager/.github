@@ -9,7 +9,7 @@ Community mods for **Heroes of Newerth: Reborn**: hero skins, teleport and kill 
 | Repository | What's inside |
 |---|---|
 | [**heroes**](https://github.com/RebornModManager/heroes) | Hero skin mods |
-| [**other**](https://github.com/RebornModManager/other) | Teleport effects, kill effects, world tweaks (tree stumps, tiny trees, tower range rings) and UI mods (Rune Plus, Plinko animation skip) |
+| [**other**](https://github.com/RebornModManager/other) | Teleport effects, kill effects, world tweaks |
  
 Each catalog repo keeps a `catalog.json` that lists every mod with its name, category, group, download URL, size and SHA-256 checksum. The mod zips and HTML previews are published as assets of the [`mods`](https://github.com/RebornModManager/heroes/releases/tag/mods) and [`previews`](https://github.com/RebornModManager/heroes/releases/tag/previews) releases, so the repos stay light and every download can be verified.
  
